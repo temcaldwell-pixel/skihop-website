@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SkiHop | Hop there. For less.</title>
+<meta name="description" content="Simple ski holidays to France and Italy. Book in four clicks. Leave everything to us. Join the SkiHop waitlist.">
+<meta name="theme-color" content="#0f2330">
+<meta property="og:title" content="SkiHop | Hop there. For less.">
+<meta property="og:description" content="Simple ski holidays to France and Italy. Join the waitlist.">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://skihop.co.uk/">
+<meta property="og:image" content="https://skihop.co.uk/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://skihop.co.uk/assets/og.png">
+<style>
+:root{--ink:#0f2330;--ink2:#17313f;--amber:#f1b84b;--snow:#f5f7f4;--mint:#dcebe4;--mute:#9db3bd}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.45;-webkit-text-size-adjust:100%;padding-bottom:84px}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+header img{height:48px;width:48px;border-radius:50%;display:block}
+header a.mini{color:var(--amber);font-weight:800;font-size:14px;text-decoration:none}
+h1{font-size:clamp(46px,14vw,76px);line-height:.95;letter-spacing:-.045em;font-weight:900;margin:18px 0 14px}
+h1 span{color:var(--amber)}
+.sub{font-size:18px;color:#d5e2e8;max-width:30ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.tags span{border:1.5px solid #ffffff30;border-radius:99px;padding:7px 13px;font-size:14px;font-weight:700}
+.card{background:var(--snow);color:var(--ink);border-radius:26px;padding:22px 20px 20px}
+.card h2{font-size:22px;letter-spacing:-.02em;margin-bottom:2px}
+.card .hint{color:#5d7480;font-size:14px;margin-bottom:16px}
+.q{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#7a5a12;margin:14px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.chip label{display:block;padding:12px 16px;border-radius:99px;background:#fff;border:2px solid #d4dfdb;font-weight:800;font-size:15px;color:var(--ink)}
+.chip input:checked+label{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip input:focus-visible+label{outline:3px solid var(--amber);outline-offset:2px}
+input[type=email]{width:100%;font:inherit;font-size:16px;padding:15px 16px;border-radius:16px;border:2px solid #d4dfdb;background:#fff;color:var(--ink)}
+input[type=email]:focus{outline:3px solid var(--amber);border-color:var(--ink)}
+.go{width:100%;margin-top:14px;border:0;border-radius:99px;background:var(--amber);color:var(--ink);font:inherit;font-weight:900;font-size:18px;padding:17px;cursor:pointer}
+.go:active{transform:scale(.98)}
+.fine{font-size:12px;color:#5d7480;margin-top:12px}
+.err{color:#b3261e;font-size:14px;font-weight:700;margin-top:10px;display:none}
+.done{display:none;text-align:center;padding:10px 0}
+.done h2{font-size:28px}.done p{color:#5d7480;margin:8px 0 16px}
+.btn2{display:block;width:100%;border:0;border-radius:99px;font:inherit;font-weight:900;font-size:16px;padding:15px;margin-top:10px;text-decoration:none;text-align:center;cursor:pointer}
+.wa{background:#25d366;color:#06220f}.cp{background:#fff;color:var(--ink);border:2px solid #d4dfdb}
+section{padding:46px 0 0}
+.eyebrow{font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+h3{font-size:34px;letter-spacing:-.035em;line-height:1;margin:8px 0 18px}
+.steps{display:grid;gap:10px}
+.step{background:var(--ink2);border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+.step b{font-size:26px;color:var(--amber);min-width:30px}
+.step p{font-weight:700}
+.step small{display:block;color:var(--mute);font-weight:500;font-size:14px}
+.chart{background:var(--mint);color:var(--ink);border-radius:26px;padding:6px 20px}.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1.5px solid #b9d0c6;font-weight:800}.row:last-child{border:0}.row i{font-style:normal;font-weight:900;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--amber);display:grid;place-items:center;flex:none}.row i.no{background:#fff;color:#b3261e;border:2px solid #b3261e}
+.next{background:var(--mint);color:var(--ink);border-radius:26px;padding:22px 20px}
+.next .eyebrow{color:#7a5a12}.next h3{margin-bottom:6px}.next p{color:#47606b;margin-bottom:6px}
+.contact a{color:var(--amber);font-weight:800;text-decoration:none;word-break:break-all}
+.contact p{margin:6px 0}
+footer{padding:36px 0 20px;color:var(--mute);font-size:12px}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#0f2330ee;backdrop-filter:blur(8px);transform:translateY(120%);transition:transform .25s;z-index:5}
+.bar.show{transform:none}
+.bar a{display:block;max-width:520px;margin:0 auto;background:var(--amber);color:var(--ink);text-align:center;font-weight:900;font-size:17px;padding:15px;border-radius:99px;text-decoration:none}
+.hp{position:absolute;left:-9999px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="assets/skihop-logo.jpg" alt="SkiHop"><a class="mini" href="#contact">Contact</a></header>
+
+<h1>Hop there.<br><span>For less.</span></h1>
+<p class="sub">Ski trips to France and Italy. No faff. No hidden extras.</p>
+<p class="sub" style="color:#fff;font-weight:800;margin-top:10px">Book in four clicks. Leave everything to us.</p>
+<div class="tags"><span>France</span><span>Italy</span><span>Coach from your city</span></div>
+
+<div class="card" id="join">
+ <form id="f1" novalidate>
+  <div id="f1body">
+  <h2>Join the SkiHop waitlist</h2>
+  <p class="hint">Spaces are limited. Waitlist members get priority booking.</p>
+  <div class="q">1 · Where do you hop on?</div>
+  <div class="chips" id="pick">
+   <div class="chip"><input type="radio" name="pickup" id="p1" value="Bristol" checked><label for="p1">Bristol</label></div>
+   <div class="chip"><input type="radio" name="pickup" id="p2" value="Milton Keynes"><label for="p2">Milton Keynes</label></div>
+   <div class="chip"><input type="radio" name="pickup" id="p3" value="London Victoria"><label for="p3">London Victoria</label></div>
+  </div>
+  <div class="q">2 · Where to?</div>
+  <div class="chips">
+   <div class="chip"><input type="radio" name="dest" id="d1" value="France" checked><label for="d1">France</label></div>
+   <div class="chip"><input type="radio" name="dest" id="d2" value="Italy"><label for="d2">Italy</label></div>
+   <div class="chip"><input type="radio" name="dest" id="d3" value="Either"><label for="d3">Either</label></div>
+  </div>
+  <div class="q">3 · Your email</div>
+  <input type="email" name="email" id="e1" placeholder="you@email.com" autocomplete="email" inputmode="email" required>
+  <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="err" id="err1">Please enter a valid email.</div>
+  <button class="go" type="submit" id="go1">Join the waitlist</button>
+  <p class="fine">We’ll only email you about SkiHop. Unsubscribe any time. Nothing is on sale or charged yet. <a href="privacy.html" style="color:inherit">Privacy policy</a></p>
+  </div>
+  <div class="done" id="done1">
+   <h2>You’re on the list.</h2>
+   <p>We’ll email you first. Got mates who’d come too?</p>
+   <a class="btn2 wa" id="share" target="_blank" rel="noopener" href="#">Send to your mates on WhatsApp</a>
+   <button class="btn2 cp" type="button" id="copy">Copy link</button>
+  </div>
+ </form>
+</div>
+
+<section>
+ <div class="eyebrow">How it works</div>
+ <h3>Three steps. Done.</h3>
+ <div class="steps">
+  <div class="step"><b>1</b><p>Join the waitlist<small>Pick-up, destination, email.</small></p></div>
+  <div class="step"><b>2</b><p>Priority booking<small>Waitlist members book before everyone else.</small></p></div>
+  <div class="step"><b>3</b><p>Hop on<small>Bristol, Milton Keynes or London Victoria.</small></p></div>
+ </div>
+</section>
+
+<section id="included">
+ <div class="eyebrow">What’s included</div>
+ <h3>Everything. In one price.</h3>
+ <div class="chart">
+  <div class="row"><span>Return coach from your pick-up point</span><i>✓</i></div>
+  <div class="row"><span>Accommodation</span><i>✓</i></div>
+  <div class="row"><span>Half board food</span><i>✓</i></div>
+  <div class="row"><span>Lift pass</span><i>✓</i></div>
+  <div class="row"><span>Ski hire</span><i>✓</i></div>
+  <div class="row"><span>Bristol, Milton Keynes or London Victoria</span><i>✓</i></div>
+  <div class="row"><span>Travel insurance (you arrange this)</span><i class="no">✗</i></div>
+  <div class="row"><span>Hidden extras</span><i class="no">✗</i></div>
+ </div>
+</section>
+
+<section id="hop">
+ <div class="next">
+  <div class="eyebrow">Not skiing?</div>
+  <h3>Hop Holidays: flight-free holidays.</h3>
+  <p>SkiHop is the first hop. Tell us what you’d hop on next. This is separate from the ski waitlist.</p>
+  <form id="f2" novalidate>
+   <div class="chips" style="margin:12px 0">
+    <div class="chip"><input type="checkbox" name="hop" id="h1" value="Cycling"><label for="h1">Cycling</label></div>
+    <div class="chip"><input type="checkbox" name="hop" id="h2" value="Padel"><label for="h2">Padel</label></div>
+    <div class="chip"><input type="checkbox" name="hop" id="h3" value="Surf"><label for="h3">Surf</label></div>
+    <div class="chip"><input type="checkbox" name="hop" id="h4" value="Hiking"><label for="h4">Hiking</label></div>
+    <div class="chip"><input type="checkbox" name="hop" id="h6" value="Yoga"><label for="h6">Yoga</label></div>
+    <div class="chip"><input type="checkbox" name="hop" id="h5" value="Something else"><label for="h5">Something else</label></div>
+   </div>
+   <input type="email" id="e2" placeholder="you@email.com" autocomplete="email" inputmode="email">
+   <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <div class="err" id="err2">Please enter a valid email.</div>
+   <button class="go" type="submit" id="go2" style="background:var(--ink);color:#fff">Tell us what you want</button>
+   <p class="fine" style="color:#47606b">We’ll only email you about SkiHop and Hop Holidays. <a href="privacy.html" style="color:inherit">Privacy policy</a></p>
+  </form>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="eyebrow">Say hi</div>
+ <h3>Got a question?</h3>
+ <p><a href="mailto:hello@skihop.co.uk">hello@skihop.co.uk</a></p>
+ <p><a id="waLink" href="#" target="_blank" rel="noopener" style="display:none">Message us on WhatsApp ↗</a></p>
+ <p id="soc"></p>
+</section>
+
+<footer>SkiHop is in development. Trips and prices aren’t confirmed and nothing can be booked yet. <a href="#" id="priv" style="color:var(--mute)">Privacy</a></footer>
+</div>
+
+<div class="bar" id="bar"><a href="#join">Join the waitlist</a></div>
+
+<script>
+/* ===== SETTINGS (marketing: edit these) ===== */
+const WA_NUMBER="447879776626";      // WhatsApp business number, digits with country code, e.g. 447700900123
+const FORM_ENDPOINT="";  // Formspree/Brevo/etc. form URL. Needed so sign-ups arrive without the visitor pressing send.
+const INSTAGRAM="";      // e.g. https://instagram.com/skihop
+const TIKTOK="";         // e.g. https://tiktok.com/@skihop
+const ANALYTICS_DOMAIN=""; // e.g. skihop.co.uk, turns on Plausible (privacy-friendly, no cookie banner needed). Needs a Plausible account.
+const PRIVACY_URL="privacy.html";    // link to your privacy policy
+/* ============================================ */
+const $=s=>document.querySelector(s);
+const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+if(WA_NUMBER){const l=$('#waLink');l.href='https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent('Hi SkiHop, I have a question.');l.style.display='inline'}
+{const s=[];if(INSTAGRAM)s.push('<a href="'+INSTAGRAM+'" target="_blank" rel="noopener">Instagram</a>');if(TIKTOK)s.push('<a href="'+TIKTOK+'" target="_blank" rel="noopener">TikTok</a>');$('#soc').innerHTML=s.join(' · ')}
+if(ANALYTICS_DOMAIN){const a=document.createElement('script');a.defer=true;a.dataset.domain=ANALYTICS_DOMAIN;a.src='https://plausible.io/js/script.js';document.head.appendChild(a)}
+if(PRIVACY_URL)$('#priv').href=PRIVACY_URL;else $('#priv').style.display='none';
+
+async function send(subject,fields,btn){
+  const lines=Object.entries(fields).map(([k,v])=>k+': '+v).join('\n');
+  if(FORM_ENDPOINT){
+    btn.disabled=true;const old=btn.textContent;btn.textContent='Sending…';
+    try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({_subject:subject},fields))});
+      if(!r.ok)throw 0;return true}catch(e){btn.disabled=false;btn.textContent=old;alert('Something went wrong. Please try again or email hello@skihop.co.uk');return false}
+  }
+  /* fallback: opens the visitor's email app (does not work in every in-app browser) */
+  location.href='mailto:hello@skihop.co.uk?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines+'\n\nI agree to SkiHop emailing me about this.');
+  return true;
+}
+$('#f1').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target;if(f.company.value)return;
+  const em=f.email.value.trim();if(!okEmail(em)){$('#err1').style.display='block';f.email.focus();return}
+  $('#err1').style.display='none';
+  const ok=await send('SkiHop waitlist',{Pickup:f.pickup.value,Destination:f.dest.value,Email:em},$('#go1'));
+  if(ok){$('#f1body').style.display='none';window.joined=1;$('#bar').style.display='none';$('#done1').style.display='block';
+   const url=location.href.split('#')[0];
+   $('#share').href='https://wa.me/?text='+encodeURIComponent('Cheap ski trips to France and Italy. Join the SkiHop waitlist: '+url)}
+});
+$('#copy').addEventListener('click',async()=>{const u=location.href.split('#')[0];try{await navigator.clipboard.writeText(u);$('#copy').textContent='Copied!'}catch(e){$('#copy').textContent=u}});
+$('#f2').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target;if(f.company.value)return;
+  const em=$('#e2').value.trim();if(!okEmail(em)){$('#err2').style.display='block';return}
+  $('#err2').style.display='none';
+  const picks=[...f.querySelectorAll('[name=hop]:checked')].map(x=>x.value).join(', ')||'Not specified';
+  const ok=await send('Hop Holidays interest',{Interested_in:picks,Email:em},$('#go2'));
+  if(ok){f.innerHTML='<h3 style="font-size:26px;margin:6px 0">Noted. You’ll hear first.</h3>'}
+});
+/* sticky bar shows once the form has scrolled out of view */
+const bar=$('#bar');new IntersectionObserver(([x])=>{bar.classList.toggle('show',!x.isIntersecting&&x.boundingClientRect.top<0)},{threshold:0}).observe($('#join'));
+</script>
+</body>
+</html>
